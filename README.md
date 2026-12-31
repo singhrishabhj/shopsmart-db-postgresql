@@ -1,6 +1,18 @@
 # ShopSmart DB
 ## PostgreSQL E-Commerce Database & Testing Project
 
+<p align="center">
+  <a href="https://www.crio.do/learn/portfolio/singhrishabhj19/" target="_blank">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&pause=900&color=00C2FF&center=true&vCenter=true&width=650&height=65&lines=EXPLORE+MY+PORTFOLIO+%E2%86%97;VIEW+MY+WORK+AND+PROJECTS;RISHABH+SINGH" alt="Explore Rishabh Singh's portfolio" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.crio.do/learn/portfolio/singhrishabhj19/">
+    <strong>↗ Visit my Crio portfolio</strong>
+  </a>
+</p>
+
 ShopSmart DB is a hands-on SQL project built while learning PostgreSQL and relational database concepts. It simulates the database layer of a basic e-commerce application, covering customers, products, orders, and the items included in each order.
 
 The project brings together database design, SQL reporting, data integrity rules, and database testing from a QA perspective. It was a practical way to understand how data is structured, how tables are connected, and how database rules can be checked through SQL.
@@ -41,7 +53,7 @@ The database contains four core tables:
 - Each order item refers to one product.
 - A product can appear in multiple order items.
 
-The `order_items` table represents the many-to-many relationship between orders and products. It also stores `price_at_purchase), so historical order details are not dependent on the product's current price.
+The `order_items` table represents the many-to-many relationship between orders and products. It also stores `price_at_purchase`, so historical order details are not dependent on the product's current price.
 
 ## Data Integrity and Constraints
 
@@ -107,7 +119,7 @@ The project includes an indexing script for columns used in joins, lookups, and 
 
 The original script also includes `users.email`, although PostgreSQL already creates an index for the UNIQUE constraint on that column. This duplicate index is a candidate for cleanup.
 
-The project introduces `EXPLAIN ANALYZE) for inspecting query execution plans. Actual before-and-after performance measurements have not yet been documented, so no performance improvement is claimed.
+The project introduces `EXPLAIN ANALYZE` for inspecting query execution plans. Actual before-and-after performance measurements have not yet been documented, so no performance improvement is claimed.
 
 ## Project Structure
 
