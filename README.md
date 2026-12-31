@@ -1,17 +1,6 @@
 # ShopSmart DB
 ## PostgreSQL E-Commerce Database & Testing Project
 
-<p align="center">
-  <a href="https://www.crio.do/learn/portfolio/singhrishabhj19/" target="_blank">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&pause=900&color=00C2FF&center=true&vCenter=true&width=650&height=65&lines=EXPLORE+MY+PORTFOLIO+%E2%86%97;VIEW+MY+WORK+AND+PROJECTS;RISHABH+SINGH" alt="Explore Rishabh Singh's portfolio" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://www.crio.do/learn/portfolio/singhrishabhj19/">
-    <strong>↗ Visit my Crio portfolio</strong>
-  </a>
-</p>
 
 ShopSmart DB is a hands-on SQL project built while learning PostgreSQL and relational database concepts. It simulates the database layer of a basic e-commerce application, covering customers, products, orders, and the items included in each order.
 
